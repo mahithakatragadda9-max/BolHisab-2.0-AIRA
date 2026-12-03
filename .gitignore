@@ -1,0 +1,16 @@
+.env
+**/.env
+*.db
+*.sqlite
+*.sqlite3
+**/.adk/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# Local backup
+aira_agent/agent_native_backup.py
