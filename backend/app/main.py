@@ -1,6 +1,7 @@
 
 from fastapi import FastAPI
-
+from backend.app.database import Base, engine
+from backend.app import models
 from backend.app.api.customers import router as customer_router
 from backend.app.api.products import router as product_router
 from backend.app.api.sales import router as sales_router
