@@ -10,7 +10,7 @@ app = FastAPI(
     description="Backend API for AIRA — BolHisab's intelligent retail assistant.",
     version="2.0.0"
 )
-
+Base.metadata.create_all(bind=engine)
 app.include_router(customer_router)
 app.include_router(product_router)
 app.include_router(sales_router)
